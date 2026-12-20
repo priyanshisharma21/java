@@ -8,7 +8,6 @@ public class MergeSort {
         for(int value:arr){
             System.out.print(value+" ");
         }
-
     }
     static void mergeSort(int[]arr,int low,int high){
         if(low>=high) return;
