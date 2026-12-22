@@ -11,7 +11,7 @@ public class CharacterHash {
         }
         System.out.println("Count characters");
         int n=5;
-        Scanner sc=new Scanner(System.in);
+        Scanner sc =new Scanner(System.in);
         while(n>0){
             char ch=sc.next().charAt(0);
             System.out.println(ch+" appears"+ hash[ch-'a']+ " times");
