@@ -1,0 +1,31 @@
+package hashing;
+import java.util.*;
+
+public class student {
+    public int rollNo;
+    public String name;
+    public student(int rollNo, String name){
+        this.rollNo = rollNo;
+        this.name = name;
+    }
+    @Override
+    public String toString(){
+        return "Student{" +
+         "rollNo=" + rollNo +
+          ", name=" +name + '\''+
+          '}';
+
+    }
+    @Override
+    public boolean equals(Object o){
+        if(this==o) return true;
+        if(o==null||getClass()!=o.getClass())return false;
+        student st=(student)o;
+        return rollNo==st.rollNo;
+    }    
+
+    @Override
+    public int hashCode(){
+        return Objects.hash(rollNo);
+    }
+}
